@@ -1,0 +1,41 @@
+[
+  {
+    "id": "greeting-hi",
+    "enabled": true,
+    "match": "exact",
+    "triggers": [
+      "hi",
+      "hello",
+      "hey"
+    ],
+    "response": "Hello! Welcome. How can I help you today?"
+  },
+  {
+    "id": "greeting-good-morning",
+    "enabled": true,
+    "match": "exact",
+    "triggers": [
+      "good morning"
+    ],
+    "response": "Good morning! What would you like to work on today?"
+  },
+  {
+    "id": "greeting-good-evening",
+    "enabled": true,
+    "match": "exact",
+    "triggers": [
+      "good evening"
+    ],
+    "response": "Good evening! How can I help you?"
+  },
+  {
+    "id": "greeting-thanks",
+    "enabled": true,
+    "match": "keywords",
+    "triggers": [
+      "thank you",
+      "thanks"
+    ],
+    "response": "You're welcome. Let me know what else you need."
+  }
+]

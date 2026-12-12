@@ -1,0 +1,25 @@
+{
+  "name": "ith-telegram-multitask-bot",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Modular Telegram multitask bot with MySQL, trials, tiered Flutterwave checkout and productivity tools.",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "set:webhook": "node scripts/set-webhook.js",
+    "delete:webhook": "node scripts/delete-webhook.js",
+    "set:commands": "node scripts/set-commands.js",
+    "migrate": "node scripts/migrate.js",
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "archiver": "^7.0.1",
+    "dotenv": "^16.6.1",
+    "expr-eval": "^2.0.2",
+    "mysql2": "^3.26.6"
+  }
+}

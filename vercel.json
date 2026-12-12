@@ -1,0 +1,14 @@
+{
+  "version": 2,
+  "functions": {
+    "api/webhook.js": {
+      "maxDuration": 30
+    },
+    "api/flutterwave-webhook.js": {
+      "maxDuration": 30
+    },
+    "api/payment-callback.js": {
+      "maxDuration": 30
+    }
+  }
+}
